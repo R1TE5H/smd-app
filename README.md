@@ -22,6 +22,12 @@ Personal finance ledger: balances, spending and monthly reports, stored in a SQL
 
 With the API running: `python3 -m http.server 5500 --directory frontend`, then open http://localhost:5500
 
+## Docker
+
+Copy `.env.example` to `.env` and choose a password, then `docker compose up --build`: the dashboard at http://localhost:8080, the API at http://localhost:8000, PostgreSQL in the volume `pgdata`.
+
+Load the CSV: `DATABASE_URL=postgresql://ledger:<password>@localhost:5432/ledger uv run ledger import`
+
 ## Tests
 
 `uv run pytest`
