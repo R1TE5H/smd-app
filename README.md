@@ -1,6 +1,6 @@
 # smd-app
 
-Personal finance ledger: balances, spending and monthly reports, stored in a SQLite database, from the command line or a web API.
+Personal finance ledger: balances, spending and monthly reports, stored in a SQLite database, from the command line, a web API or a web dashboard.
 
 ## Run it
 
@@ -18,6 +18,10 @@ Personal finance ledger: balances, spending and monthly reports, stored in a SQL
 
 `uv run fastapi dev src/ledger/api.py`, then open http://127.0.0.1:8000/docs
 
+## Dashboard
+
+With the API running: `python3 -m http.server 5500 --directory frontend`, then open http://localhost:5500
+
 ## Tests
 
 `uv run pytest`
@@ -29,7 +33,7 @@ Personal finance ledger: balances, spending and monthly reports, stored in a SQL
 - ~~Monthly report of income and spending~~
 - ~~A database instead of a CSV file~~
 - ~~A web API~~
-- A dashboard
+- ~~A dashboard~~
 
 ## Author
 Ritesh Persaud
